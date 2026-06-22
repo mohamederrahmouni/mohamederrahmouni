@@ -25,19 +25,6 @@ Passionate about Machine Learning, Data Analytics, Big Data technologies, and tr
 <table>
 <tr>
 <td>
-<a href="https://github.com/mohamederrahmouni" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40"/>
-</a>
-</td>
-<td>
-<a href="https://github.com/mohamederrahmouni" target="_blank">
-github.com/mohamederrahmouni
-</a>
-</td>
-</tr>
-
-<tr>
-<td>
 <a href="https://linkedin.com/in/mohamed-errahmouni-a43b46385" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40"/>
 </a>
@@ -58,6 +45,19 @@ linkedin.com/in/mohamed-errahmouni-a43b46385
 <td>
 <a href="mailto:mohamederrahmouni155@gmail.com">
 mohamederrahmouni155@gmail.com
+</a>
+</td>
+</tr>
+
+<tr>
+<td>
+<a href="tel:+212602098803">
+<img src="https://img.icons8.com/ios-filled/50/000000/phone.png" alt="Phone" height="40"/>
+</a>
+</td>
+<td>
+<a href="tel:+212602098803">
++212 602098803
 </a>
 </td>
 </tr>
