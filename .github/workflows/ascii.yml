@@ -1,0 +1,36 @@
+name: Generate ASCII profile SVG
+
+on:
+  push:
+    paths:
+      - "assets/profile.png"     # regenerate whenever you replace your photo
+  workflow_dispatch:              # lets you trigger it manually from the Actions tab
+
+permissions:
+  contents: write                # needed so the workflow can push the generated SVG
+
+jobs:
+  build-ascii:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate ASCII SVG
+        run: python ascii_svg.py assets/profile.png
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/profile_ascii.svg
+          git diff --staged --quiet || git commit -m "Auto-update ASCII profile SVG"
+          git push
