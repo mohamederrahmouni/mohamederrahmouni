@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="assets/profile_ascii.svg" alt="ASCII profile" width="700"/>
-</p>
-
-
 <h1 align="center">Hi 👋, I'm Mohamed Errahmouni</h1>
 
 <h3 align="center">
